@@ -232,8 +232,8 @@ function menu(){
   const sw = el('input',{type:'checkbox',onchange:e=>{ cfg.instant = e.target.checked; }}); sw.checked = cfg.instant;
   show(
     el('div',{class:'hero'},
-      el('h1',{},'Подготовка к ',el('span',{},'экзамену')),
-      el('p',{},'Теория информации · тесты в формате Platonus')),
+      el('h1',{},'Подготовка к экзамену по ',el('span',{},'теории информации')),
+      el('p',{},'Тесты в формате Platonus')),
     el('div',{class:'pills'},
       el('span',{class:'pill'},el('b',{},String(QUESTIONS.length)),' вопросов'),
       el('span',{class:'pill'},'Ошибок сохранено: ',el('b',{},String(mist.size))),
