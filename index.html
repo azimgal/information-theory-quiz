@@ -232,7 +232,7 @@ function menu(){
   const sw = el('input',{type:'checkbox',onchange:e=>{ cfg.instant = e.target.checked; }}); sw.checked = cfg.instant;
   show(
     el('div',{class:'hero'},
-      el('h1',{},'Готовься к экзамену ',el('span',{},'красиво')),
+      el('h1',{},'Подготовка к ',el('span',{},'экзамену')),
       el('p',{},'Теория информации · тесты в формате Platonus')),
     el('div',{class:'pills'},
       el('span',{class:'pill'},el('b',{},String(QUESTIONS.length)),' вопросов'),
